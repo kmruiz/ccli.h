@@ -1,6 +1,10 @@
+when:
+  - branch: main
+    event: push
+
 steps:
   - name: test
-    image: alpine:3.20
+    image: alpine:3.25.1
     commands:
       - apk add --no-cache make gcc musl-dev
       - make test
