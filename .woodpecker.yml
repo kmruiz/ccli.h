@@ -1,0 +1,6 @@
+steps:
+  - name: test
+    image: alpine:3.20
+    commands:
+      - apk add --no-cache make gcc musl-dev
+      - make test
