@@ -1,4 +1,5 @@
 # ccli.h
+[![status-badge](https://ci.codeberg.org/api/badges/18619/status.svg)](https://ci.codeberg.org/repos/18619)
 ---
 
 Single header library for command line argument parsing in C. This library was
